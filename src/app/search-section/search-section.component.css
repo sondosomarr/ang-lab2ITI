@@ -1,0 +1,9 @@
+.moderator{
+   background: yellow;
+}
+.admin{
+    background: red;
+ }
+ .user{
+    background: green;
+ }
